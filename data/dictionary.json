@@ -7173,9 +7173,9 @@
     "examples": [
       {
         "script": [
-          ". r,aalb ,at as Tok ,auP ."
+          ". r,aalb ,at as ,aauok ,auP ."
         ],
-        "romanization": "Puwei-kot sa tei blayr?",
+        "romanization": "Puwei-kouwai sa tei blayr?",
         "translation": "How many did you try?"
       }
     ]
@@ -28562,8 +28562,8 @@
   },
   {
     "id": 2362,
-    "word": "kot",
-    "script": "Tok",
+    "word": "kouwai",
+    "script": ",aauok",
     "meaning": "number, digit, finger, toe",
     "type": "root",
     "type_label": "Root",
@@ -28572,8 +28572,8 @@
   },
   {
     "id": 2363,
-    "word": "kotr",
-    "script": "rTok",
+    "word": "kouwayr",
+    "script": "r,aauok",
     "meaning": "count",
     "type": "vt-a",
     "type_label": "Verb, transitive, active voice",
@@ -28582,8 +28582,8 @@
   },
   {
     "id": 2364,
-    "word": "kotse",
-    "script": ",r sTok",
+    "word": "kouaise",
+    "script": ",r s,aauok",
     "meaning": "counted by",
     "type": "vt-p",
     "type_label": "Verb, transitive, passive voice",
@@ -28592,8 +28592,8 @@
   },
   {
     "id": 2365,
-    "word": "kotra",
-    "script": "arTok",
+    "word": "kouwaya",
+    "script": "aeauok",
     "meaning": "counting",
     "type": "vi-a",
     "type_label": "Verb, intransitive, active voice",
@@ -28602,8 +28602,8 @@
   },
   {
     "id": 2366,
-    "word": "kotrei",
-    "script": ",arTok",
+    "word": "kouwayei",
+    "script": ",aeauok",
     "meaning": "being counted",
     "type": "vi-p",
     "type_label": "Verb, intransitive, passive voice",
@@ -28612,8 +28612,8 @@
   },
   {
     "id": 2367,
-    "word": "su-kotrei",
-    "script": ",arTok us",
+    "word": "su-kouwayei",
+    "script": ",aeauok us",
     "meaning": "things that are counted",
     "type": "compound",
     "type_label": "Compound",
@@ -28622,8 +28622,8 @@
   },
   {
     "id": 2368,
-    "word": "mrek-kot",
-    "script": "Tok cerM",
+    "word": "kouwai-mrek",
+    "script": "cerM ,aauok",
     "meaning": "phalanx (finger segment)",
     "type": "compound",
     "type_label": "Compound",
@@ -28632,8 +28632,8 @@
   },
   {
     "id": 2369,
-    "word": "kot-gej",
-    "script": "jeg Tok",
+    "word": "kouwai-gej",
+    "script": "jeg ,aauok",
     "meaning": "screwdriver",
     "type": "compound",
     "type_label": "Compound",
@@ -28642,8 +28642,8 @@
   },
   {
     "id": 2370,
-    "word": "ba-kot",
-    "script": "Tok ab",
+    "word": "ba-kouwai",
+    "script": ",aauok ab",
     "meaning": "toe",
     "type": "compound",
     "type_label": "Compound",
@@ -28652,8 +28652,8 @@
   },
   {
     "id": 2371,
-    "word": "gaai-kot",
-    "script": "Tok ,aaag",
+    "word": "gaai-kouwai",
+    "script": ",aauok ,aaag",
     "meaning": "integer",
     "type": "compound",
     "type_label": "Compound",
@@ -28662,9 +28662,9 @@
     "examples": [
       {
         "script": [
-          ". mak as u ,aM ,aP as Tok ."
+          ". mak as u ,aM ,aP as ,aauok ."
         ],
-        "romanization": "Kot sa pei-mei u sa kam.",
+        "romanization": "Kouwai sa pei-mei u sa kam.",
         "translation": "The hand has five fingers."
       }
     ]
@@ -48964,8 +48964,8 @@
   },
   {
     "id": 4062,
-    "word": "puwei-kot",
-    "script": "Tok ,auP",
+    "word": "puwei-kouwai",
+    "script": ",aauok ,auP",
     "meaning": "how many",
     "type": "compound",
     "type_label": "Compound",
